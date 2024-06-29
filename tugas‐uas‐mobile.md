@@ -1,5 +1,5 @@
 ## laporan penelitian aplikasi
-[Laporan-apk-catatanku.docx](https://github.com/user-attachments/files/15955684/Laporan-apk-catatanku.docx)
+[Laporan-apk-catatanku.docx](https://github.com/user-attachments/files/16040122/Laporan-apk-catatanku.docx)
 
 ## link youtube (tutorial pembuatan apk)
 [https://youtu.be/y8n-XSNZsAc](https://youtu.be/y8n-XSNZsAc)
